@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<record>
+      <header>
+        <identifier>info:ark/67531/metapth1029567</identifier>
+        <datestamp>2019-05-17T17:06:32Z</datestamp>
+        <setSpec>partner:ASPL</setSpec>
+        <setSpec>collection:APSP</setSpec>
+        <setSpec>access_rights:public</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" >
+          <dc:title>[Burial Plot]</dc:title>
+          <dc:creator>Boone, Alanson D.</dc:creator>
+          <dc:subject>Places - United States - Texas - Travis County - Austin</dc:subject>
+          <dc:subject>Social Life and Customs - Customs - Funerals - Cemeteries</dc:subject>
+          <dc:subject>Black &amp; white photographs</dc:subject>
+          <dc:subject>Dry plate negatives</dc:subject>
+          <dc:description>Photograph of a grave immediately following a burial in what is likely Austin's Oakwood Cemetery. A floral arrangement in the shape of a cross is at the head of the grave, and flowers cover the dirt over the plot. A headstone with the name "Charles W." is at the head of the grave to the left. Two benches are behind the burial plot. The image is partially obscured due to deterioration of the original photograph.</dc:description>
+          <dc:contributor>Austin Photo Supply</dc:contributor>
+          <dc:date>1900~/1920~</dc:date>
+          <dc:type>Photograph</dc:type>
+          <dc:format>1 photograph : glass photonegative, b&amp;w ; 5 x 7 in.</dc:format>
+          <dc:format>Image</dc:format>
+          <dc:identifier>AR-2018-011-047</dc:identifier>
+          <dc:identifier>https://texashistory.unt.edu/ark:/67531/metapth1029567/</dc:identifier>
+          <dc:identifier>ark: ark:/67531/metapth1029567</dc:identifier>
+          <dc:language>English</dc:language>
+        </oai_dc:dc>
+      </metadata>
+    </record>

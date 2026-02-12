@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<record>
+      <header>
+        <identifier>info:ark/67531/metapth1029570</identifier>
+        <datestamp>2021-03-23T14:39:08Z</datestamp>
+        <setSpec>partner:ASPL</setSpec>
+        <setSpec>collection:APSP</setSpec>
+        <setSpec>access_rights:public</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>[Fairland Depot]</dc:title>
+          <dc:creator>Boone, Alanson D.</dc:creator>
+          <dc:subject>Business, Economics and Finance - Transportation - Railroads - Depots</dc:subject>
+          <dc:subject>Black &amp; white photographs</dc:subject>
+          <dc:subject>Dry plate negatives</dc:subject>
+          <dc:description>Photograph of Fairland Depot in Burnet County. A train engine is on the tracks and passengers wait to board on a small platform. A caboose can be seen in the distance on right on a second set of tracks. A windmill and water tower stand in front of the depot building, and some type of mechanical or construction apparatus can be seen on the far left in the foreground. The image is partially obscured due to deterioration of the original photograph.</dc:description>
+          <dc:contributor>Austin Photo Supply</dc:contributor>
+          <dc:date>1900~</dc:date>
+          <dc:type>Photograph</dc:type>
+          <dc:format>1 photograph : glass photonegative, b&amp;w ; 5 x 7 in.</dc:format>
+          <dc:format>Image</dc:format>
+          <dc:identifier>AR-2018-011-001</dc:identifier>
+          <dc:identifier>https://texashistory.unt.edu/ark:/67531/metapth1029570/</dc:identifier>
+          <dc:identifier>ark: ark:/67531/metapth1029570</dc:identifier>
+          <dc:language>English</dc:language>
+          <dc:coverage>The Texas Landscape</dc:coverage>
+          <dc:coverage>United States - Texas - Burnet County - Fairland</dc:coverage>
+        </oai_dc:dc>
+      </metadata>
+    </record>

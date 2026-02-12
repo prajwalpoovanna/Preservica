@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<record>
+      <header>
+        <identifier>info:ark/67531/metapth1029524</identifier>
+        <datestamp>2020-10-09T18:10:31Z</datestamp>
+        <setSpec>partner:ASPL</setSpec>
+        <setSpec>collection:APSP</setSpec>
+        <setSpec>access_rights:public</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" >
+          <dc:title>[Gathering at Texas State Capitol]</dc:title>
+          <dc:creator>Boone, Alanson D.</dc:creator>
+          <dc:subject>Places - United States - Texas - Travis County - Austin</dc:subject>
+          <dc:subject>Government and Law - State Capitols</dc:subject>
+          <dc:subject>Government and Law - Politics</dc:subject>
+          <dc:subject>Black &amp; white photographs</dc:subject>
+          <dc:subject>Dry plate negatives</dc:subject>
+          <dc:description>Photograph of a community gathering, likely a political rally, at the Texas State Capitol Building. Many men and a handful of women crowd together to hear speakers. A small platform with chairs for those leading the gathering can be seen across the crowd. Two men stand on a ledge outside a second floor window for a better vantage point. The image is partially obscured due to deterioration of the original photograph.</dc:description>
+          <dc:contributor>Austin Photo Supply</dc:contributor>
+          <dc:date>1900~/1920~</dc:date>
+          <dc:type>Photograph</dc:type>
+          <dc:format>1 photograph : glass photonegative, b&amp;w ; 5 x 7 in.</dc:format>
+          <dc:format>Image</dc:format>
+          <dc:identifier>AR-2018-011-008</dc:identifier>
+          <dc:identifier>https://texashistory.unt.edu/ark:/67531/metapth1029524/</dc:identifier>
+          <dc:identifier>ark: ark:/67531/metapth1029524</dc:identifier>
+          <dc:language>English</dc:language>
+          <dc:coverage>New South, Populism, Progressivism, and the Great Depression, 1877-1939</dc:coverage>
+        </oai_dc:dc>
+      </metadata>
+    </record>

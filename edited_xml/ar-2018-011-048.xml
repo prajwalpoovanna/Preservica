@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<record>
+      <header>
+        <identifier>info:ark/67531/metapth1029506</identifier>
+        <datestamp>2019-05-17T17:06:15Z</datestamp>
+        <setSpec>partner:ASPL</setSpec>
+        <setSpec>collection:APSP</setSpec>
+        <setSpec>access_rights:public</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" >
+          <dc:title>[High School Students in Shop Class at Austin High School]</dc:title>
+          <dc:creator>Boone, Alanson D.</dc:creator>
+          <dc:subject>Places - United States - Texas - Travis County - Austin</dc:subject>
+          <dc:subject>Education - Schools - Students</dc:subject>
+          <dc:subject>Science and Technology - Tools</dc:subject>
+          <dc:subject>Black &amp; white photographs</dc:subject>
+          <dc:subject>Dry plate negatives</dc:subject>
+          <dc:subject>Portrait photographs</dc:subject>
+          <dc:description>Photograph of twenty high school students and one teacher at Stephen F. Austin High School in Austin, Texas in some sort of shop class. The co-ed group stands posed, facing the camera, among worktables. Some of the female students wear aprons and hold tools in their hands. A brick wall with large windows is in the background. The image is partially obscured due to deterioration of the original photograph.</dc:description>
+          <dc:contributor>Austin Photo Supply</dc:contributor>
+          <dc:date>1900~/1920~</dc:date>
+          <dc:type>Photograph</dc:type>
+          <dc:format>1 photograph : glass photonegative, b&amp;w ; 5 x 7 in.</dc:format>
+          <dc:format>Image</dc:format>
+          <dc:identifier>AR-2018-011-048</dc:identifier>
+          <dc:identifier>https://texashistory.unt.edu/ark:/67531/metapth1029506/</dc:identifier>
+          <dc:identifier>ark: ark:/67531/metapth1029506</dc:identifier>
+          <dc:language>English</dc:language>
+        </oai_dc:dc>
+      </metadata>
+    </record>

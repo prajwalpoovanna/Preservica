@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<record>
+      <header>
+        <identifier>info:ark/67531/metapth1029525</identifier>
+        <datestamp>2019-05-21T11:01:42Z</datestamp>
+        <setSpec>partner:ASPL</setSpec>
+        <setSpec>collection:APSP</setSpec>
+        <setSpec>access_rights:public</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" >
+          <dc:title>[Four Men Outside of The Mansion]</dc:title>
+          <dc:creator>Boone, Alanson D.</dc:creator>
+          <dc:subject>Places - United States - Texas - Travis County - Austin</dc:subject>
+          <dc:subject>Business, Economics and Finance - Hotels</dc:subject>
+          <dc:subject>Black &amp; white photographs</dc:subject>
+          <dc:subject>Dry plate negatives</dc:subject>
+          <dc:description>Photograph of four men standing outside of a building, perhaps a hotel, on a city street. The men look at the camera under the building's sign that reads, "The Mansion." One other man can be seen in the background standing in a doorway. One of Austin's historic Moonlight Towers can be seen just behind the building. The image is partially obscured due to deterioration of the original photograph.</dc:description>
+          <dc:contributor>Austin Photo Supply</dc:contributor>
+          <dc:date>1900~/1920~</dc:date>
+          <dc:type>Photograph</dc:type>
+          <dc:format>1 photograph : glass photonegative, b&amp;w ; 5 x 7 in.</dc:format>
+          <dc:format>Image</dc:format>
+          <dc:identifier>AR-2018-011-012</dc:identifier>
+          <dc:identifier>https://texashistory.unt.edu/ark:/67531/metapth1029525/</dc:identifier>
+          <dc:identifier>ark: ark:/67531/metapth1029525</dc:identifier>
+          <dc:language>English</dc:language>
+        </oai_dc:dc>
+      </metadata>
+    </record>

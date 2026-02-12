@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<record>
+      <header>
+        <identifier>info:ark/67531/metapth1029483</identifier>
+        <datestamp>2019-05-17T17:36:55Z</datestamp>
+        <setSpec>partner:ASPL</setSpec>
+        <setSpec>collection:APSP</setSpec>
+        <setSpec>access_rights:public</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" >
+          <dc:title>[Log Cabin and Cow on River Bank]</dc:title>
+          <dc:creator>Boone, Alanson D.</dc:creator>
+          <dc:subject>Landscape and Nature</dc:subject>
+          <dc:subject>Agriculture - Domestic Animals - Cattle</dc:subject>
+          <dc:subject>Landscape and Nature - Water - Rivers</dc:subject>
+          <dc:subject>Black &amp; white photographs</dc:subject>
+          <dc:subject>Dry plate negatives</dc:subject>
+          <dc:description>Photograph of a log cabin on the bank of what is likely the Colorado River in Austin, Travis County, Texas. The log cabin is surrounded by trees and enclosed by a barbed wire fence with a small gate. One cow stands outside the cabin but inside the fence. The image is partially obscured due to deterioration of the original photograph.</dc:description>
+          <dc:contributor>Austin Photo Supply</dc:contributor>
+          <dc:date>1900~/1920~</dc:date>
+          <dc:type>Photograph</dc:type>
+          <dc:format>1 photograph : glass photonegative, b&amp;w ; 5 x 7 in.</dc:format>
+          <dc:format>Image</dc:format>
+          <dc:identifier>AR-2018-011-049</dc:identifier>
+          <dc:identifier>https://texashistory.unt.edu/ark:/67531/metapth1029483/</dc:identifier>
+          <dc:identifier>ark: ark:/67531/metapth1029483</dc:identifier>
+          <dc:language>English</dc:language>
+          <dc:coverage>United States - Texas - Travis County - Austin</dc:coverage>
+          <dc:coverage>The Texas Landscape</dc:coverage>
+          <dc:coverage>1900~/1920~</dc:coverage>
+        </oai_dc:dc>
+      </metadata>
+    </record>
