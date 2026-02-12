@@ -1,0 +1,211 @@
+{
+  "info": {
+    "_postman_id": "eaefe4e1-106f-4de5-91bc-212dd1f89b30",
+    "name": "Preservica",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20633574"
+  },
+  "item": [
+    {
+      "name": "Login",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "// Parse the JSON response",
+              "const jsonData = pm.response.json();",
+              "",
+              "// Verify status code is 200",
+              "pm.test(\"Status code is 200\", function () {",
+              "    pm.response.to.have.status(200);",
+              "});",
+              "",
+              "// Verify success is true",
+              "pm.test(\"Success is true\", function () {",
+              "    pm.expect(jsonData.success).to.eql(true);",
+              "});",
+              "",
+              "// Check for required fields and store in environment variables",
+              "pm.test(\"Response contains required fields\", function () {",
+              "    pm.expect(jsonData).to.have.property(\"token\");",
+              "});",
+              "",
+              "// Store tokens and expiry info in environment variables",
+              "if (jsonData.token) {",
+              "    pm.environment.set(\"preservica_token\", jsonData.token);",
+              "} else {",
+              "    console.error(\"ERROR: 'token' field is missing from the response\");",
+              "}"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/x-www-form-urlencoded",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "urlencoded",
+          "urlencoded": [
+            {
+              "key": "username",
+              "value": "prajju63@gmail.com",
+              "type": "text",
+              "uuid": "12be3b57-84c1-471c-a535-362156818a93"
+            },
+            {
+              "key": "password",
+              "value": "Whatiam12!",
+              "type": "text",
+              "uuid": "a5d7d8d9-5dda-4c4a-b7b5-4feb81e314b9"
+            }
+          ]
+        },
+        "url": {
+          "raw": "https://demo.preservica.com/api/accesstoken/login",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "preservica",
+            "com"
+          ],
+          "path": [
+            "api",
+            "accesstoken",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Identify",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Preservica-Access-Token",
+            "value": "{{preservica_token}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://demo.preservica.com/OAI-PMH?verb=Identify",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "preservica",
+            "com"
+          ],
+          "path": [
+            "OAI-PMH"
+          ],
+          "query": [
+            {
+              "key": "verb",
+              "value": "Identify"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ListMetadataFormats",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Preservica-Access-Token",
+            "value": "{{preservica_token}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://demo.preservica.com/OAI-PMH?verb=ListMetadataFormats",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "preservica",
+            "com"
+          ],
+          "path": [
+            "OAI-PMH"
+          ],
+          "query": [
+            {
+              "key": "verb",
+              "value": "ListMetadataFormats"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "ListRecords",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Preservica-Access-Token",
+            "value": "{{preservica_token}}",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "https://demo.preservica.com/OAI-PMH?verb=ListRecords&metadataPrefix=oai_dc&from=2024-12-01&until=2025-07-18",
+          "protocol": "https",
+          "host": [
+            "demo",
+            "preservica",
+            "com"
+          ],
+          "path": [
+            "OAI-PMH"
+          ],
+          "query": [
+            {
+              "key": "verb",
+              "value": "ListRecords"
+            },
+            {
+              "key": "metadataPrefix",
+              "value": "oai_dc"
+            },
+            {
+              "key": "from",
+              "value": "2024-12-01"
+            },
+            {
+              "key": "until",
+              "value": "2025-07-18"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
